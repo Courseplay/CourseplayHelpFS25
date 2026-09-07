@@ -10,7 +10,7 @@ Também é possível de ter a ceifeira e descarregar sozinha num reboque no camp
 Pode-se definir os limites em campos personalizados como por exemplo: em caso de prados que não são reconhecidos como campos normais.  
 Por último existe uma ligação com o Autodrive, que permite que se encha a semeadora num silo perto ou descarregue as auto carregadoras sozinhas.  
   
-Para mais informação é favor visitar o github: https://github.com/Courseplay/Courseplay_FS22 .  
+Para mais informação é favor visitar o github: https://github.com/Courseplay/Courseplay_FS25 .  
 Aí pode-se ter ajuda ou reportar algum problema que lhe tenha ocorrido.  
 Finalmente agradecemos todos os tradutores e a nossa comunidade para reportar erro ou ocorrências, dando-nos sempre opiniões e novas ideias.  
   

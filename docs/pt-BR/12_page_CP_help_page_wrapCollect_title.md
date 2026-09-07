@@ -1,4 +1,4 @@
-# Fardos coletar e embalar
+# Coletar e embalar fardos
 
   
 O embalar e a coleta dos fardos podem ser feitos de duas maneiras diferentes.  
@@ -12,7 +12,7 @@ O contador no HUD mostra os fardos restantes no campo desde a última varredura.
 
   
 Embalar fardos é muito simples. Carregue uma rota da sua enfardadeira e comece como qualquer outro trabalho de campo, ou sem uma rota,  
-inicie-o com o fardos coletar/embalar no HUD ou no Menu AI.  
+inicie-o com o fardos coletar/embalar no HUD ou no Menu IA.  
   
 
   

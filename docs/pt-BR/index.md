@@ -12,7 +12,7 @@ Por fim, o CP possui uma interface para o Autodrive, que permite o reabastecimen
 Os descarregadores de colheitadeiras conseguem criar uma pilha perto do campo com as frutas carregadas.  
 No Farming Simulator 25, o Courseplay tem seu próprio menu, que você pode acessar por meio de diferentes botões no HUD.  
         
-Para mais informações, visite nosso github: https://github.com/Courseplay/Courseplay_FS22.  
+Para mais informações, visite nosso github: https://github.com/Courseplay/Courseplay_FS25.  
 Lá você pode obter ajuda ou relatar qualquer problema que tenha enfrentado.  
 Por fim, agradecemos a todos os tradutores e nossa comunidade por relatar bugs, fornecer feedback de uso e novas ideias.  
   

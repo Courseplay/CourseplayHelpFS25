@@ -1,4 +1,4 @@
-# Editor rota
+# Editor de rota
 
   
 O editor de rotas pode ser usado para editar rotas e campos customizados.  

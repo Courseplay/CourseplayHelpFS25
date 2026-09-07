@@ -11,7 +11,7 @@ O início e o fim não devem se sobrepor!
 ![Image](../assets/images/recordcustomhelp_0_0_765_510.png)
 
   
-No Menu AI, você verá sua borda de campo gravada.  
+No Menu IA, você verá sua borda de campo gravada.  
 Ao clicar no nome, você terá a opção de excluí-lo ou renomeá-lo.  
 
 

@@ -1,4 +1,4 @@
-# Gerador de rotas na cabeceira
+# Gerador de rotas: cabeceira
 
   
 As configurações de cabeceira só serão exibidas quando você definir pelo menos 1 em Número de cabeceiras.  

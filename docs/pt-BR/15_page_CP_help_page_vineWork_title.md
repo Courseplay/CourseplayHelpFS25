@@ -5,7 +5,7 @@ Trabalhar em videirashas é um pouco mais complexo do que trabalhar em um campo 
 Para obter o melhor resultado, as videiras devem estar todas próximas umas das outras dentro da grade padrão.  
 O final e o início de cada videira também devem ter aproximadamente o mesmo comprimento.  
 Se as videiras estiverem em um campo existente, você pode abrir o gerador de rotas maneira direta como normal.  
-Se eles não estiverem em um campo, você deve ir até o Menu AI e colocar o marcador de campo nas videiras.    
+Se eles não estiverem em um campo, você deve ir até o Menu IA e colocar o marcador de campo nas videiras.    
 
 
   

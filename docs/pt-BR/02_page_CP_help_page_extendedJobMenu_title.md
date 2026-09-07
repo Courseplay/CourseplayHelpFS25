@@ -1,12 +1,12 @@
-# Estender menu AI
+# Menu IA avançado
 
   
-As configurações do Helper agora estão em nosso próprio novo menu "Helper settings".  
-Funciona muito como o antigo AI Menu.  
-Selecione um veículo no menu AI para criar um trabalho, com base nas ferramentas anexadas ou no veículo selecionado.  
-Ao lado do mapa e das configurações do trabalho, você encontrará as configurações para o gerador de curso e o gerador de curso vine na parte superior. Elas só são acessíveis com uma ferramenta válida quando você está criando um trabalho.  
-Para gerar um curso e iniciar os trabalhos do Courseplay, você precisará criar o trabalho CP: Fieldwork com uma ferramenta ou veículo válido.  
-Dica: para obter acesso mais rápido, você pode clicar em "no course" no HUD. Isso o levará ao menu com um trabalho já criado para o veículo. ajuda.  
+As configurações do ajudante agora estão em nosso próprio novo menu "Configurações do ajudante".  
+Funciona muito como o antigo menu IA.  
+Selecione um veículo no menu IA para criar um trabalho, com base nas ferramentas anexadas ou no veículo selecionado.  
+Ao lado do mapa e das configurações do trabalho, você encontrará as configurações do gerador de rotas e do gerador de rotas de videiras na parte superior. Elas só são acessíveis com uma ferramenta válida quando você está criando um trabalho.  
+Para gerar uma rota e iniciar os trabalhos do Courseplay, você precisará criar o trabalho CP: Trabalho no campo com uma ferramenta ou veículo válido.  
+Dica: para obter acesso mais rápido, você pode clicar em "nenhuma rota" no HUD. Isso o levará ao menu com um trabalho já criado para o veículo.  
 
 
 ![Image](../assets/images/startjobmenuhelp_0_0_1024_895.png)

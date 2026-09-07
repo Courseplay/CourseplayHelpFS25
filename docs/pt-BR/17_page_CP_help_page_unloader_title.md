@@ -21,7 +21,7 @@ evitar esperar a chamada de uma colheitadeira com a carreta quase cheia.
   
 Se você usar uma carreta para descarregar, existem duas maneiras de transportar sua colheita para um silo ou para um ponto de venda: o ajudante da Giants  
 ou AutoDrive.  
-Você pode usar o menu AI e criar um trabalho, ativando a função de ajudante do Giants e descarregando no alvo   
+Você pode usar o menu IA e criar um trabalho, ativando a função de ajudante do Giants e descarregando no alvo   
 na parte inferior da lista ou pela ativação do ícone de roda no HUD.  
 Neste último caso, você deve escolher a estação de descarga depois que o ícone da roda ficar azul.  
   
@@ -39,7 +39,7 @@ Caso a carreta esteja cheia e a bazuca ainda não esteja vazia, ela irá procura
 Se não houver carreta disponível, ela continuará a descarregar a colheitadeira até ficar cheia.  
 
 
-## Decarregar no campo
+## Descarregar no campo
 
   
 A posição de descarga pode ser selecionada com o marcador de descarga.  

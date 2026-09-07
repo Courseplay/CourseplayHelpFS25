@@ -1,4 +1,4 @@
-# Mudança simétrica de idioma
+# Mudança simétrica de faixa
 
   
 A mudança de faixa simétrica é usada em cursos multiferramentas e informa ao motorista em qual faixa ele deve dirigir após a curva.  

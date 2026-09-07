@@ -9,7 +9,7 @@ R: Segure o botão esquerdo do mouse no título para arrastar o HUD para a posi�
 B: Clique no ícone Courseplay para acessar as configurações globais.  
 C: Nesta posição é apresentado o nome do seu veículo. Clicar nele o levará ao menu de configurações do veículo.  
 D: Esses símbolos servem para: (1) excluir o curso atualmente carregado, (2a) alternar como o curso será exibido, (2b) se nenhum curso estiver carregado, um botão de gravação é mostrado para gravar uma rota na borda do campo, (3 ) para iniciar ou parar o auxiliar.  
-E: Este ícone de alvo possui diferentes opções dependendo do modo selecionado, abre o Menu AI com o trabalho e pode colocar marcador e configurações adicionais para o trabalho. No lado esquerdo do ícone, com um trabalho de campo em execução, é mostrado o tempo restante do curso.  
+E: Este ícone de alvo possui diferentes opções dependendo do modo selecionado, abre o Menu IA com o trabalho e pode colocar marcador e configurações adicionais para o trabalho. No lado esquerdo do ícone, com um trabalho de campo em execução, é mostrado o tempo restante do curso.  
 F: Clique no texto para alternar os modos disponíveis para suas ferramentas atuais.  
 G: As configurações mostradas nesta linha dependem do trabalho atual. Isso será explicado com as fotos a seguir.  
 
@@ -38,7 +38,7 @@ D: O mesmo que acima, mas aqui você pode ajustar a posição do descarregador e
 E: Semelhante a copiar um percurso, aqui você pode copiar as posições dos marcadores para outro veículo.  
 
 
-## Fardos coletar/embalar
+## Coletar/embalar fardos
 
 ![Image](../assets/images/minihudhelp_balecollect_0_0_478_305.png)
 
@@ -48,7 +48,7 @@ B: Tipo de fardos a recolher/embalar.
 C: Deslocamento entre a linha central do trator e a linha central do braço da carregadeira. Pode ser necessário ajustar isso para tratores maiores (por exemplo, com pneus mais largos).  
       
 
-## Carregar silo
+## Carregador de silo
 
 ![Image](../assets/images/minihudhelp_siloloader_0_0_478_305.png)
 
@@ -59,7 +59,7 @@ C: O Courseplay precisa da altura exata acima do solo definida corretamente. Com
 D: Assim como no descarregador, você pode copiar as posições dos marcadores para outro veículo.  
 
 
-## Trabalho no silo
+## Trabalhador do silo
 
 ![Image](../assets/images/minihudhelp_siloworker_0_0_478_305.png)
 

@@ -1,4 +1,4 @@
-# Gerador de rotas centro
+# Gerador de rotas: centro
 
   
 O gerador fornece vários padrões diferentes para gerar o curso para o centro do campo. O melhor padrão é  
@@ -44,7 +44,7 @@ espiral
 ![Image](../assets/images/spiral_0_0_1024_590.png)
 
 ## 
-racetrack
+circular
 
 
 ![Image](../assets/images/racetrack_0_0_1024_589.png)

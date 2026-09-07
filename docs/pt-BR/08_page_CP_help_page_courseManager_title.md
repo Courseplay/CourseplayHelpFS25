@@ -5,7 +5,7 @@ O gerenciador de rotas permite que você salve rotas e carregue a rota salvo nov
 Isso é realmente importante, quando você deseja ter vários trabalhadores dirigindo a mesma rota para comboio (multi implementos).  
 Este recurso também permite que você colete a fileira para trás por uma colheitadeira ou um ceifador com uma carreta de forragem ou uma enfardadeira.  
   
-O local para salvar os arquivos de rotas é: ..\My Games\FarmingSimulator2022\modSettings\FS22_Courseplay\Courses\Mapname.SampleModMap (ou para vanilla, por exemplo, MapUS).  
+O local para salvar os arquivos de rotas é: ..\My Games\FarmingSimulator2025\modSettings\FS25_Courseplay\Courses\Mapname.SampleModMap (ou para vanilla, por exemplo, MapUS).  
 O gestor de rotas funciona de forma diferente do que você está acostumado no FS19.  
 As rotas são salvas em pastas, que serão exibidas à esquerda. Isso significa que você precisaria de pelo menos uma pasta para começar a salvar rotas.  
 As pastas podem ser criadas simplesmente pelo botão na parte inferior da tela e digitando um nome.  

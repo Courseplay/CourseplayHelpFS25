@@ -1,4 +1,4 @@
-# Gerador de ilhas na rota
+# Gerador de rotas: ilhas
 
   
 Dirigir ao redor da ilha agora só é possível com uma volta completa ao redor dela.  

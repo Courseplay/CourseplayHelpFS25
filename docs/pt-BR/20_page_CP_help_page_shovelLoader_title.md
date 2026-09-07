@@ -1,4 +1,4 @@
-# Wheelloader Driver
+# Pá carregadeira / Carregador frontal
 
   
 Este modo habilita carregadeiras de rodas e tratores com carregador frontal.  
@@ -25,7 +25,7 @@ Para iniciar um auxiliar de carregadeira de rodas, você precisa definir as posi
 A posição de carregamento funciona da mesma forma que no modo carregador. Um quadrado azul será criado ao redor da pilha.  
   
 A posição de descarga depende se você deseja descarregar em uma arreta ou em uma estação de descarga.  
-Se descarregar no trailer estiver selecionado, a área onde o carreta será estacionado precisa ser selecionada no menu AI.  
+Se descarregar no trailer estiver selecionado, a área onde o carreta será estacionado precisa ser selecionada no menu IA.  
 O ajudante irá dirigir até qualquer carreta estacionado na área. A direção do marcador não tem significado real.  
 Se quiser descarregar em uma estação de descarga, você precisa mudar o alvo e marcar o trigger com a posição de descarga.  
 

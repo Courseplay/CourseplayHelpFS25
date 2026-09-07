@@ -1,4 +1,4 @@
-# Gerador de rotas especialista
+# Gerador de rotas: modo especialista
 
   
 Algumas configurações só são visíveis se você definir o modo especialista como ativo nas configurações globais do courseplay.  

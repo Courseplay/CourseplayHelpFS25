@@ -1,11 +1,11 @@
-# Gerente de curso
+# Gestor de rotas
 
   
 O gerenciador de cursos permite que você salve cursos e carregue o curso salvo novamente mais tarde.  
 Isso é realmente importante, quando você deseja ter vários trabalhadores dirigindo o mesmo curso para comboio (multiferramentas).  
 Esse recurso também permite que você colete a faixa deixada para trás por uma colheitadeira ou um enleirador com um vagão de forragem ou uma enfardadeira.  
   
-O local para salvar os arquivos do curso é: ..\My Games\FarmingSimulator2022\modSettings\FS22_Courseplay\Courses\Mapname.SampleModMap (ou para vanilla, por exemplo, MapUS).  
+O local para salvar os arquivos do curso é: ..\My Games\FarmingSimulator2025\modSettings\FS25_Courseplay\Courses\Mapname.SampleModMap (ou para vanilla, por exemplo, MapUS).  
 O gestor do curso funciona de forma diferente do que você está acostumado no FS19.  
 Os cursos são salvos em pastas, que serão exibidas à esquerda. Isso significa que você precisaria de pelo menos uma pasta para começar a salvar cursos.  
 As pastas podem ser criadas simplesmente pelo botão na parte inferior da tela e digitando um nome.  

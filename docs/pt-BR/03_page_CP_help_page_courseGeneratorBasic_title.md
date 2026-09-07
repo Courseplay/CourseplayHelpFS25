@@ -1,4 +1,4 @@
-# Gerador de rotas basico
+# Gerador de rotas básico
 
   
 O gerador de rotas do Courseplay é uma ferramenta sofisticada que pode gerar rotas de trabalho de campo personalizados para cada trabalho possível.  
